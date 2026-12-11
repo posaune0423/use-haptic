@@ -81,7 +81,7 @@ Clone the repository and run the sample app:
 
 ```bash
 git clone https://github.com/posaune0423/use-haptic.git
-cd sample/deno-vite-react
+cd use-haptic/sample/deno-vite-react
 deno task dev
 ```
 
