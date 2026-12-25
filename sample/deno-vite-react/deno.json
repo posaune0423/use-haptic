@@ -1,9 +1,9 @@
 {
   "version": "0.0.1",
   "tasks": {
-    "dev": "deno run -A --node-modules-dir npm:vite --host",
-    "build": "deno run -A --node-modules-dir npm:vite build",
-    "preview": "deno run -A --node-modules-dir npm:vite preview",
+    "dev": "deno run -A --node-modules-dir npm:vite@^6.4.6 --host",
+    "build": "deno run -A --node-modules-dir npm:vite@^6.4.6 build",
+    "preview": "deno run -A --node-modules-dir npm:vite@^6.4.6 preview",
     "serve": "deno run --allow-net --allow-read jsr:@std/http@1/file-server dist/"
   },
   "compilerOptions": {
@@ -17,7 +17,7 @@
     "react": "npm:react@^19.1.0",
     "react-dom": "npm:react-dom@^19.1.0",
     "use-haptic": "../../src/mod.ts",
-    "vite": "npm:vite@^6.0.1",
+    "vite": "npm:vite@^6.4.6",
     "vite-plugin-qrcode": "npm:vite-plugin-qrcode@^0.2.3",
     "@types/react": "npm:@types/react@^19.1.0",
     "@types/react-dom": "npm:@types/react-dom@^19.1.2",
